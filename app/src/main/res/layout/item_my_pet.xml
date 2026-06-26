@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="150dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/colorWhite">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/ivMyPetPhoto"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_placeholder_pet"
+            android:contentDescription="@string/cd_pet_photo" />
+        <TextView
+            android:id="@+id/tvVaccinatedBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="@string/vaccinated_badge"
+            android:textSize="9sp"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/bg_status_adoption"
+            android:visibility="gone" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:background="#CC000000">
+            <TextView
+                android:id="@+id/tvMyPetName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Buddy"
+                android:textSize="14sp"
+                android:textColor="@color/colorWhite"
+                android:fontFamily="sans-serif-bold"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end" />
+            <TextView
+                android:id="@+id/tvMyPetSpecies"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dog"
+                android:textSize="10sp"
+                android:textColor="@color/colorSecondaryVariant"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp"
+                android:background="@drawable/bg_status_adoption" />
+            <Button
+                android:id="@+id/btnViewProfile"
+                android:layout_width="match_parent"
+                android:layout_height="28dp"
+                android:layout_marginTop="6dp"
+                android:text="@string/view_profile"
+                android:textSize="10sp"
+                android:textColor="@color/colorWhite"
+                android:background="@drawable/bg_button_primary" />
+        </LinearLayout>
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

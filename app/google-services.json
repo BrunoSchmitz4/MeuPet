@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "643871887733",
+    "project_id": "meupet-71309",
+    "storage_bucket": "meupet-71309.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643871887733:android:671d5f81bc868e40b6433c",
+        "android_client_info": {
+          "package_name": "com.meupet.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "643871887733-8p6lo8vrr1okoo40gnt9j4k9ikmrj4a5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.meupet.app",
+            "certificate_hash": "1e4847f40724b7cf9ddc754fb0fadd3a8af8e86d"
+          }
+        },
+        {
+          "client_id": "643871887733-5em7769gepqpmm03oaiosio76m1os5qp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyg3wTG7hiH1SQ5rZHk68hHy4xWKBVRQ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "643871887733-5em7769gepqpmm03oaiosio76m1os5qp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

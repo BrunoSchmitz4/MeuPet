@@ -1,0 +1,43 @@
+# Build outputs
+/build/
+app/build/
+**/build/
+
+# Gradle cache e metadados locais
+.gradle/
+gradle-wrapper.jar
+
+# Configuração local (caminho do SDK, chaves de API locais)
+local.properties
+
+# IDE - Android Studio / IntelliJ
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/misc.xml
+.idea/deploymentTargetDropDown.xml
+*.iml
+
+# Keystores - NUNCA versionar
+*.keystore
+*.jks
+
+# Arquivos de saída gerados
+/schemas/
+captures/
+*.ap_
+*.apk
+*.aab
+
+# Relatórios de lint
+lint/
+*.html
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db

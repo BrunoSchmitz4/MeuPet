@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/nav_label_home" />
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_nav_map"
+        android:title="@string/nav_label_map" />
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/ic_nav_add"
+        android:title="@string/nav_label_add" />
+    <item
+        android:id="@+id/nav_vaccines"
+        android:icon="@drawable/ic_nav_vaccines"
+        android:title="@string/nav_label_vaccines" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/nav_label_profile" />
+</menu>

@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">MeuPet</string>
+    <string name="app_tagline">Conectando corações. Salvando vidas.</string>
+    <string name="welcome_back">Bem-vindo de volta. Vamos encontrar amigos peludos.</string>
+    <string name="email_hint">voce@exemplo.com</string>
+    <string name="email_label">E-mail</string>
+    <string name="password_label">Senha</string>
+    <string name="forgot_password">Esqueceu?</string>
+    <string name="btn_enter">Entrar</string>
+    <string name="or_divider">OU</string>
+    <string name="sign_in_google">Entrar com Google</string>
+    <string name="create_account">Cadastre-se aqui</string>
+    <string name="already_have_account">Já tem uma conta?</string>
+    <string name="log_in">Entrar</string>
+    <string name="register_account">Cadastrar Conta</string>
+    <string name="create_account_title">Criar Conta</string>
+    <string name="create_account_subtitle">Preencha os dados abaixo para começar.</string>
+    <string name="full_name_label">Nome Completo</string>
+    <string name="full_name_hint">Maria Silva</string>
+    <string name="email_address_label">Endereço de E-mail</string>
+    <string name="email_address_hint">maria@exemplo.com</string>
+    <string name="confirm_password_label">Confirmar Senha</string>
+    <string name="upload_photo">Enviar foto</string>
+    <string name="filter_all">Todos</string>
+    <string name="filter_adoption">Adoção</string>
+    <string name="filter_lost">Perdido</string>
+    <string name="filter_found">Encontrado</string>
+    <string name="btn_view_map">Ver no Mapa</string>
+    <string name="btn_details">Detalhes</string>
+    <string name="btn_favorite">Favoritar</string>
+    <string name="hours_ago">Há %d horas</string>
+    <string name="just_now">Agora mesmo</string>
+    <string name="status_adoption">Adoção</string>
+    <string name="status_lost">Perdido</string>
+    <string name="status_found">Encontrado</string>
+    <string name="register_pet_title">Cadastrar um Pet</string>
+    <string name="register_pet_subtitle">Ajude um amigo peludo a encontrar seu lar ou tutor.</string>
+    <string name="post_type_label">Tipo de Publicação</string>
+    <string name="photos_label">Fotos</string>
+    <string name="upload_photos_hint">Envie fotos para ajudar a identificar o pet.</string>
+    <string name="btn_camera">Câmera</string>
+    <string name="btn_gallery">Galeria</string>
+    <string name="pet_details_section">Detalhes do Pet</string>
+    <string name="name_if_known">Nome (se conhecido)</string>
+    <string name="name_hint">Ex: Rex</string>
+    <string name="breed_label">Raça</string>
+    <string name="breed_hint">Ex: Golden Retriever</string>
+    <string name="age_label">Idade</string>
+    <string name="select_age">Selecione a idade</string>
+    <string name="sex_label">Sexo</string>
+    <string name="select_sex">Selecione o sexo</string>
+    <string name="size_label">Tamanho</string>
+    <string name="select_size">Selecione o tamanho</string>
+    <string name="location_label">Localização</string>
+    <string name="enter_location">Informe a localização</string>
+    <string name="description_label">Descrição</string>
+    <string name="description_hint">Informe marcas características, detalhes da coleira ou notas de comportamento...</string>
+    <string name="btn_publish_post">Publicar</string>
+    <string name="vaccines_title">Carteira de Vacinação</string>
+    <string name="current_pet_label">Pet Atual</string>
+    <string name="up_to_date_label">Em dia</string>
+    <string name="delayed_label">Atrasadas</string>
+    <string name="filter_vaccine">Filtrar</string>
+    <string name="applied_label">Aplicada em</string>
+    <string name="next_dose_label">Próxima Dose</string>
+    <string name="status_on_time">Em Dia</string>
+    <string name="status_delayed">Atrasada</string>
+    <string name="btn_add_vaccine">Adicionar Vacina</string>
+    <string name="edit_profile">Editar Perfil</string>
+    <string name="rescued_pets">PETS RESGATADOS</string>
+    <string name="my_activity">MINHA ATIVIDADE</string>
+    <string name="my_posts">Minhas Publicações</string>
+    <string name="my_posts_subtitle">Gerencie suas publicações de resgate</string>
+    <string name="favorites">Favoritos</string>
+    <string name="favorites_subtitle">Pets que você curtiu</string>
+    <string name="account_section">CONTA</string>
+    <string name="settings">Configurações</string>
+    <string name="log_out">Sair</string>
+    <string name="my_pets_section">Meus Pets</string>
+    <string name="add_pet_link">+ Adicionar Pet</string>
+    <string name="view_profile">Ver Perfil</string>
+    <string name="vaccinated_badge">Vacinado</string>
+    <string name="add_another_pet">Adicionar Outro Pet</string>
+    <string name="add_another_pet_subtitle">Acompanhe todos os seus resgates.</string>
+    <string name="filter_label">Filtros</string>
+    <string name="owner_label">Tutor</string>
+    <string name="location_detail_label">Localização</string>
+    <string name="nav_label_home">Início</string>
+    <string name="nav_label_map">Mapa</string>
+    <string name="nav_label_add">Adicionar</string>
+    <string name="nav_label_vaccines">Vacinas</string>
+    <string name="nav_label_profile">Perfil</string>
+    <string name="nav_title_add_pet">Adicionar Pet</string>
+    <string name="nav_title_pet_details">Detalhes do Pet</string>
+    <string name="error_email_invalid">E-mail inválido.</string>
+    <string name="error_password_short">A senha deve ter pelo menos 6 caracteres.</string>
+    <string name="error_passwords_dont_match">As senhas não coincidem.</string>
+    <string name="error_name_empty">Por favor, informe seu nome.</string>
+    <string name="error_email_empty">Por favor, informe o e-mail.</string>
+    <string name="error_password_empty">Por favor, informe a senha.</string>
+    <string name="error_pet_name_empty">Informe o nome ou descrição do pet.</string>
+    <string name="error_pet_photo_required">A foto do pet é obrigatória.</string>
+    <string name="error_location_required_lost">Pets perdidos precisam de localização.</string>
+    <string name="error_vaccine_date_future">A data da vacina não pode ser futura.</string>
+    <string name="error_vaccine_name_required">O nome da vacina é obrigatório.</string>
+    <string name="error_login_failed">Login falhou. Verifique suas credenciais.</string>
+    <string name="error_register_failed">Cadastro falhou. Tente novamente.</string>
+    <string name="error_generic">Algo deu errado. Tente novamente.</string>
+    <string name="msg_login_success">Bem-vindo de volta!</string>
+    <string name="msg_register_success">Conta criada com sucesso!</string>
+    <string name="msg_pet_saved">Pet publicado com sucesso!</string>
+    <string name="msg_vaccine_saved">Vacina adicionada!</string>
+    <string name="msg_favorited">Adicionado aos favoritos!</string>
+    <string name="msg_unfavorited">Removido dos favoritos.</string>
+    <string name="msg_logged_out">Você saiu da conta.</string>
+    <string name="cd_pet_photo">Foto do pet</string>
+    <string name="cd_user_avatar">Foto do usuário</string>
+    <string name="cd_paw_logo">Logo MeuPet</string>
+    <string name="cd_back">Voltar</string>
+    <string-array name="age_options">
+        <item>Filhote (&lt; 1 ano)</item>
+        <item>1 ano</item>
+        <item>2 anos</item>
+        <item>3 anos</item>
+        <item>4 anos</item>
+        <item>5 anos</item>
+        <item>6 anos</item>
+        <item>7+ anos</item>
+        <item>Idoso (10+)</item>
+    </string-array>
+    <string-array name="sex_options">
+        <item>Macho</item>
+        <item>Fêmea</item>
+        <item>Desconhecido</item>
+    </string-array>
+    <string-array name="size_options">
+        <item>Pequeno</item>
+        <item>Médio</item>
+        <item>Grande</item>
+        <item>Gigante</item>
+    </string-array>
+    <string name="error_empty_fields">Por favor, preencha todos os campos.</string>
+    <string name="error_camera_permission">Permissão de câmera negada.</string>
+    <string name="error_google_sign_in">Erro ao entrar com Google.</string>
+    <string name="post_published">Post publicado com sucesso!</string>
+    <string name="btn_save">Salvar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="pet_owner">Responsável pelo pet</string>
+    <string name="btn_contact_adopt">Entrar em Contato / Adotar</string>
+    <string name="cd_favorite">Favoritar</string>
+    <string name="add_vaccine_title">Adicionar Vacina</string>
+    <string name="add_vaccine_subtitle">Registre a vacina do seu pet</string>
+    <string name="date_hint">dd/MM/yyyy</string>
+    <string name="vaccine_name_label">Nome da Vacina</string>
+    <string name="vaccine_name_hint">Ex: Antirrábica</string>
+    <string name="vaccine_type_label">Tipo</string>
+    <string name="vaccine_type_hint">Ex: Core Vaccine</string>
+    <string name="default_web_client_id">643871887733-5em7769gepqpmm03oaiosio76m1os5qp.apps.googleusercontent.com</string>
+    <string name="edit_pet_title">Editar Pet</string>
+    <string name="edit_pet_subtitle">Atualize as informações da publicação.</string>
+    <string name="btn_save_changes">Salvar Alterações</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_delete">Excluir</string>
+    <string name="delete_pet_title">Excluir publicação</string>
+    <string name="delete_pet_message">Tem certeza que deseja excluir esta publicação? Esta ação não pode ser desfeita.</string>
+    <string name="msg_pet_updated">Publicação atualizada!</string>
+    <string name="msg_pet_deleted">Publicação excluída.</string>
+    <string name="error_delete_failed">Não foi possível excluir. Tente novamente.</string>
+    <string name="favorites_title">Favoritos</string>
+    <string name="my_posts_title">Minhas Publicações</string>
+    <string name="empty_favorites">Você ainda não favoritou nenhum pet.</string>
+    <string name="empty_my_posts">Você ainda não publicou nenhum pet.</string>
+    <string name="edit_profile_title">Editar Perfil</string>
+    <string name="profile_name_label">Nome</string>
+    <string name="btn_change_photo">Trocar Foto</string>
+    <string name="msg_profile_updated">Perfil atualizado!</string>
+    <string name="error_profile_update_failed">Não foi possível atualizar o perfil.</string>
+    <string name="contact_phone_label">Telefone para contato (opcional)</string>
+    <string name="contact_phone_hint">(00) 00000-0000</string>
+    <string name="contact_dialog_title">Contato do responsável</string>
+    <string name="contact_email_line">E-mail: %s</string>
+    <string name="contact_phone_line">Telefone: %s</string>
+    <string name="contact_no_info">Nenhuma informação de contato disponível.</string>
+    <string name="error_no_pet_selected">Selecione um pet primeiro</string>
+    <string name="empty_vaccines">Nenhuma vacina registrada para este pet.\nToque em + para adicionar.</string>
+    <string name="empty_pets_vaccines">Você não tem pets cadastrados.\nAdicione um pet para gerenciar vacinas.</string>
+    <string name="btn_close">Fechar</string>
+</resources>
